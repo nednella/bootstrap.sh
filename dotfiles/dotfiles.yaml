@@ -7,5 +7,6 @@ destinations:
     aerospace: $XDG_CONFIG_HOME/aerospace
     karabiner: $XDG_CONFIG_HOME/karabiner
     agentos: $XDG_CONFIG_HOME/agentos
+    orchestrator: $XDG_CONFIG_HOME/orchestrator
     gemini: $HOME/.gemini/config
     antigravity-cli: $HOME/.gemini/antigravity-cli

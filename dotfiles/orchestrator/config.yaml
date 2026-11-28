@@ -1,0 +1,169 @@
+data_dir: ~/Library/Mobile Documents/com~apple~CloudDocs/Documents/orchestrator
+projects_dir: ~/code
+keep_mac_awake: true
+app_text_scale: 1
+app_theme:
+app_theme_dark: upscope-dark
+app_theme_light: upscope-light
+app_accent_dark:
+app_accent_light:
+editor_app: Visual Studio Code
+new_thread_place: worktree
+new_thread_access: supervised
+projects:
+  - name: orchestrator
+    directory: /Users/nednella/code/orchestrator
+    pr_checks_command: "fix the failing checks on PR #{n} and push; never merge, mark ready or request reviewers"
+    pr_conflict_command: "PR #{n} conflicts with main: rebase onto origin/main, never merge main in; resolve the conflicts, run the tests and push with --force-with-lease; never merge, mark ready or request reviewers"
+    pr_review_command: "address the review on PR #{n}: fix what it asks and push; never merge, mark ready or request reviewers"
+    pr_review_drafts: false
+    pr_watch_method: ""
+    pr_poll_interval: 10s
+    queue_sections:
+      - name: Inbox
+        labels: ["*"]
+        actions:
+          - { name: Work, command: "/work {n}" }
+    note_command: ""
+    prompt_send: auto
+    issue_branch: issue-{n}
+    setup_command: ""
+    cleanup_command: git worktree remove {force} {worktree}
+    cleanup_mode:
+      close: auto
+      merge: auto
+    browser_enabled: true
+    browser_start_url: ""
+    digest_schedule: weekly
+  - name: agentos
+    directory: /Users/nednella/code/agentos
+    pr_checks_command: "fix the failing checks on PR #{n} and push; never merge, mark ready or request reviewers"
+    pr_conflict_command: "PR #{n} conflicts with main: rebase onto origin/main, never merge main in; resolve the conflicts, run the tests and push with --force-with-lease; never merge, mark ready or request reviewers"
+    pr_review_command: "address the review on PR #{n}: fix what it asks and push; never merge, mark ready or request reviewers"
+    pr_review_drafts: false
+    pr_watch_method: ""
+    pr_poll_interval: 10s
+    queue_sections:
+      - name: Inbox
+        labels: ["*"]
+        actions:
+          - { name: Work, command: "/work {n}" }
+    note_command: ""
+    prompt_send: auto
+    issue_branch: issue-{n}
+    setup_command: ""
+    cleanup_command: git worktree remove {force} {worktree}
+    cleanup_mode:
+      close: auto
+      merge: auto
+    browser_enabled: true
+    browser_start_url: ""
+    digest_schedule: weekly
+  - name: livedocument
+    directory: /Users/nednella/code/upscope/livedocument
+    pr_checks_command: "fix the failing checks on PR #{n} and push; never merge, mark ready or request reviewers"
+    pr_conflict_command: "PR #{n} conflicts with master: rebase onto origin/master, never merge master in; resolve the conflicts, run the tests and push with --force-with-lease; never merge, mark ready or request reviewers"
+    pr_review_command: "address the review on PR #{n}: fix what it asks, resolve the threads you fixed and push; never merge, mark ready or request reviewers"
+    pr_review_drafts: false
+    pr_watch_method: ""
+    pr_poll_interval: 10s
+    queue_sections:
+      - name: Ready
+        labels: [ready]
+        draggable_from: []
+        actions:
+          - { name: Work, command: "/work {n}" }
+          - { name: Work (Manual), command: "/work {n} manual" }
+      - name: Needs you
+        labels: [needs-human]
+        draggable_from: []
+        actions:
+          - { name: Work (Manual), command: "/work {n} manual" }
+      - name: Roadmap
+        labels: [roadmap]
+        actions:
+          - { name: Plan, command: "/plan {n}", model: opus, effort: high, access: read }
+          - { name: Plan (Fable), command: "/plan {n}", model: fable, effort: high, access: read }
+      - name: Backlog
+        labels: [backlog]
+        actions:
+          - { name: Open, command: "" }
+      - name: Ideas
+        labels: [idea]
+        actions:
+          - { name: Open, command: "" }
+    note_command: ""
+    prompt_send: auto
+    issue_branch: issue-{n}
+    setup_command: ""
+    cleanup_command: git worktree remove {force} {worktree}
+    cleanup_mode:
+      close: auto
+      merge: auto
+    browser_enabled: true
+    browser_start_url: ""
+    digest_schedule: weekly
+  - name: sanity
+    directory: /Users/nednella/code/sanity
+    pr_checks_command: "PR #{n} has failing checks. Find the cause, fix it, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_conflict_command: "PR #{n} conflicts with its base branch. Bring the base branch's changes into the PR's branch as this repository does it, resolve the conflicts, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_review_command: "PR #{n} got a review or comment. Read it, fix what it asks, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_review_drafts: false
+    pr_watch_method: ""
+    pr_poll_interval: 10s
+    queue_sections:
+      - name: Web
+        labels: [web]
+        actions:
+          - { name: Work, command: "/work {n}" }
+      - name: Server
+        labels: [server]
+        actions:
+          - { name: Work, command: "/work {n}" }
+      - name: Bot
+        labels: [bot]
+        actions:
+          - { name: Work, command: "/work {n}" }
+      - name: Plugin
+        labels: [plugin]
+        actions:
+          - { name: Work, command: "/work {n}" }
+      - name: Roadmap
+        labels: [roadmap]
+        actions:
+          - { name: Work, command: "/work {n}" }
+    note_command: ""
+    prompt_send: auto
+    issue_branch: issue-{n}
+    setup_command: ""
+    cleanup_command: git worktree remove {force} {worktree}
+    cleanup_mode:
+      close: auto
+      merge: auto
+    browser_enabled: true
+    browser_start_url: ""
+    digest_schedule: weekly
+  - name: checkout-bot
+    directory: /Users/nednella/code/checkout-bot
+    pr_checks_command: "PR #{n} has failing checks. Find the cause, fix it, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_conflict_command: "PR #{n} conflicts with its base branch. Bring the base branch's changes into the PR's branch as this repository does it, resolve the conflicts, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_review_command: "PR #{n} got a review or comment. Read it, fix what it asks, run the tests and push. Never merge the PR, mark it ready or request reviewers."
+    pr_review_drafts: false
+    pr_watch_method: ""
+    pr_poll_interval: 10s
+    queue_sections:
+      - name: Inbox
+        labels: ["*"]
+        actions:
+          - { name: Work, command: "/work {n}" }
+    note_command: ""
+    prompt_send: auto
+    issue_branch: issue-{n}
+    setup_command: ""
+    cleanup_command: git worktree remove {force} {worktree}
+    cleanup_mode:
+      close: manual
+      merge: auto
+    browser_enabled: true
+    browser_start_url: ""
+    digest_schedule: weekly
