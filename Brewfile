@@ -11,8 +11,6 @@ brew "go"
 brew "jq"
 brew "bun"
 
-brew "ngrok"
-
 cask "proton-mail"
 cask "proton-pass"
 cask "spotify"
