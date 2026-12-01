@@ -25,6 +25,7 @@ projects:
     color: violet
   - name: livedocument
     directory: /Users/nednella/code/upscope/livedocument
+    setup_command: upscope setup
     pr_watch_method: ""
     pr_poll_interval: 10s
     queue_sections:
@@ -52,12 +53,12 @@ projects:
         labels: [idea]
         actions:
           - { name: Open, command: "" }
-    setup_command: ""
     cleanup_mode:
       close: auto
       merge: auto
     browser_enabled: true
     digest_schedule: weekly
+    color: cyan
   - name: sanity
     directory: /Users/nednella/code/sanity
     pr_watch_method: ""
