@@ -69,7 +69,7 @@ Commit messages, PR and issue text, docs and comments follow the repository's st
 
 ## Agents
 
-Give implementation and research to subagents. Do trivial edits yourself. Run independent work in parallel. Choose the agent from its description. Where a project defines its own agents, use those.
+Use a subagent when it pays for the hand-off: independent work that can run in parallel, or a read across many files where I need only the conclusion. Do small or sequential work yourself. Choose the agent from its description. Where a project defines its own agents, use those.
 
 ## Actions outside this machine
 
