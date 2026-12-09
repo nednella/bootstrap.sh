@@ -47,8 +47,7 @@
     "command": "~/.claude/statusline.sh"
   },
   "enabledPlugins": {
-    "claude-mem@thedotmack": true,
-    "superpowers@claude-plugins-official": true
+    "claude-mem@thedotmack": true
   },
   "extraKnownMarketplaces": {
     "thedotmack": {
