@@ -8,6 +8,13 @@ export XDG_CONFIG_HOME="$HOME/.config"
 export CODE="$HOME/code"
 export PATH="$HOME/.local/bin:$PATH"
 
+# Cache directory
+export XDG_CACHE_HOME="$HOME/Library/Caches"
+export NPM_CONFIG_CACHE="$XDG_CACHE_HOME/npm"
+export BUN_INSTALL_CACHE_DIR="$XDG_CACHE_HOME/bun"
+export PUPPETEER_CACHE_DIR="$XDG_CACHE_HOME/puppeteer"
+export STARSHIP_CACHE="$XDG_CACHE_HOME/starship"
+
 # Upscope
 export UPSCOPE_DIR="$CODE/upscope"
 export PATH="$PATH:$UPSCOPE_DIR/bin"
