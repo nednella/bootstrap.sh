@@ -57,3 +57,6 @@ bindkey '^[[Z' undo               # Shift+Tab undoes the accept (zsh undo)
 
 # must be sourced last — it hooks the line editor
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# 1Password CLI plugins
+source /Users/nednella/.config/op/plugins.sh
