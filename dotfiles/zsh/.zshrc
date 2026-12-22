@@ -58,5 +58,6 @@ bindkey '^[[Z' undo               # Shift+Tab undoes the accept (zsh undo)
 # must be sourced last — it hooks the line editor
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-# 1Password CLI plugins
-source /Users/nednella/.config/op/plugins.sh
+# 1Password CLI plugins, on Macs that have them
+# Not in orchestrator threads: the gh alias would hide the gh that the app gives them
+[[ -n $ORCHESTRATOR_THREAD || ! -r ~/.config/op/plugins.sh ]] || source ~/.config/op/plugins.sh
