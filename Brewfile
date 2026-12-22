@@ -29,6 +29,8 @@ cask "font-jetbrains-mono-nerd-font"
 
 # upscope
 
+cask "1password"
+cask "1password-cli"
 brew "lazydocker"
 brew "docker-machine"
 brew "docker-compose"
