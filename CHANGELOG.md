@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/nednella/bootstrap.sh/compare/v1.7.0...v1.8.0) (2026-12-22)
+
+
+### Features
+
+* remove the ssh-key command ([#13](https://github.com/nednella/bootstrap.sh/issues/13)) ([492363a](https://github.com/nednella/bootstrap.sh/commit/492363abfa8db2bb4db028eff9d319083eecc3fc))
+
 ## [1.7.0](https://github.com/nednella/bootstrap.sh/compare/v1.6.0...v1.7.0) (2026-06-16)
 
 
