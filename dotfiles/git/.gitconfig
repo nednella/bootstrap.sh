@@ -1,6 +1,25 @@
 [user]
 	name			= nednella
-	email 			= 119449811+nednella@users.noreply.github.com 
+	email 			= 119449811+nednella@users.noreply.github.com
+
+# Force HTTPS over SSH
+[url "https://github.com/"]
+	insteadOf = git@github.com:
+	insteadOf = ssh://git@github.com/
+
+# Get auth token from GitHub CLI
+[credential "https://github.com"]
+	helper = 							# Prevents MacOS from saving a copy
+	helper = !gh auth git-credential
+
+# Get auth token from GitHub CLI
+[credential "https://gist.github.com"]
+	helper = 							# Prevents MacOS from saving a copy
+	helper = !gh auth git-credential
+
+# Keep this block below credential blocks to ensure auth overrides work
+[include]
+	path = ~/.gitconfig.local
 
 [core]
 	editor 			= code --new-window --wait 
