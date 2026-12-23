@@ -10,7 +10,6 @@ new_thread_access: full
 projects:
   - name: orchestrator
     directory: /Users/nednella/code/orchestrator
-    pr_watch_method: ""
     pr_poll_interval: 10s
     queue_sections:
       - name: Inbox
@@ -26,7 +25,6 @@ projects:
   - name: livedocument
     directory: /Users/nednella/code/upscope/livedocument
     setup_command: upscope setup
-    pr_watch_method: ""
     pr_poll_interval: 10s
     queue_sections:
       - name: Ready
@@ -61,7 +59,6 @@ projects:
     color: cyan
   - name: sanity
     directory: /Users/nednella/code/sanity
-    pr_watch_method: ""
     pr_poll_interval: 10s
     queue_sections:
       - name: Web
@@ -92,7 +89,6 @@ projects:
     color: cyan
   - name: checkout-bot
     directory: /Users/nednella/code/checkout-bot
-    pr_watch_method: ""
     pr_poll_interval: 10s
     queue_sections:
       - name: Inbox
